@@ -1,1 +1,1 @@
-_займи мозги_
+[cxemus.zaymimozgi.ru](https://cxemus.zaymimozgi.ru/)
