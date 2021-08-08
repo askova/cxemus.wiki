@@ -1,1 +1,1 @@
-[cxemus.zaymimozgi.ru](https://cxemus.zaymimozgi.ru/)
+Что это за сервис и для чего он нужен?
