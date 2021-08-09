@@ -1,1 +1,1 @@
-_Заходи и пробуй:_ [cxemus.zaymimozgi.ru](https://cxemus.zaymimozgi.ru/)
+_заходи и пробуй:_ [cxemus.zaymimozgi.ru](https://cxemus.zaymimozgi.ru/)
