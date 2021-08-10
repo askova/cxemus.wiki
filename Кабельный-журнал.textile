@@ -1,0 +1,7 @@
+  - cables.xlsx
+  - cables_journal__base.csv.txt
+
+|/2=.КАБЕЛЬ |\2=. УСТРОЙСТВА |
+|_=. ПЕРВЫЙ |_=. ВТОРОЙ |
+|_<. 111 |=. KAHUNA IN 01 |=. CCU1 SLOT2 OUT 1 |
+|_<. 222 |=. AXON GDR26 0108 OUT B2 |=. Rack 1-13, 24RU |
