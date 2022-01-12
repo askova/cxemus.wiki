@@ -4,4 +4,4 @@
 
 # [[Создаем схему шаг за шагом]] 🚀
 
-Сообщество в [Telegram'е](https://t.me/+T2AEEotVTPc3NDIy) 💬
+Сообщество **Схемуса** в [Telegram](https://t.me/+T2AEEotVTPc3NDIy) 💬
