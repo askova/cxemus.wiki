@@ -1,1 +1,1 @@
-_заходи и пробуй:_ [cxemus.zaymimozgi.ru](https://cxemus.zaymimozgi.ru/)
+_Появились вопросы?_ Вступайте в сообщество **Схемуса** в [Telegram](https://t.me/+T2AEEotVTPc3NDIy) 💬 
