@@ -1,8 +1,3 @@
-<details open><summary><h1></h1></summary>
-
-> 
-</details>
-
 <details open><summary><h1>Почему локальная схема открывается в Adobe Illustrator с ошибкой?</h1></summary>
 
 > Типичная ошибка при открытии схемы - отсутствие некоторых глифов в шрифте, например: 📅 📝 ✅
