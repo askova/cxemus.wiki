@@ -25,10 +25,6 @@
 
 > ### Google Chrome 
 > Пройдите по ссылке: **chrome://settings/help**
-> 
->_или_
->
-> Откройте: _Cправка > О браузере Google Chrome_
 >
 > ### Adobe Illustrator
 > `Windows` _Help > About Illustrator_
