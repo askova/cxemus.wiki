@@ -25,7 +25,7 @@
 > [[Подробнее|Скрипт-jsx-для-Adobe-Illustrator]] описано в wiki-статье
 </details>
 
-<details open><summary><h1>Как узнать мои версии "Adobe Illustrator" и "Google Chrome"?</h1></summary>
+<details open><summary><h1>Как узнать мои версии <br> "Adobe Illustrator" и "Google Chrome"?</h1></summary>
 
 > ### Google Chrome 
 > Пройдите по ссылке: **chrome://settings/help**
